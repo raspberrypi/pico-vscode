@@ -37,7 +37,7 @@ If you have any issues while installing, please check out the [Troubleshooting](
 - **Quick Project Setup**: Quickly create new Pico projects from the Explorer view when no workspace is open.
 - **MicroPython Support**: Create MicroPython-based Pico projects with support provided through the MicroPico extension.
 - **Rust Support**: Create and develop Rust-based Pico projects based on the [rp-hal](https://github.com/rp-rs/rp-hal) crate.
-- **Zephyr Support**: Create and develop Zephyr-based Pico projects using the official [Zephyr SDK](https://docs.zephyrproject.org/latest/getting_started/index.html).
+- **Zephyr Support**: Create and develop Zephyr-based Pico projects using the official [Zephyr SDK](https://docs.zephyrproject.org/latest/develop/getting_started/index.html).
 
 ## Requirements by OS
 
